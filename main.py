@@ -15,8 +15,7 @@ TOKEN = os.getenv("BOT_TOKEN")
 PORT = int(os.getenv("PORT", "10000"))
 
 ADMIN_IDS = {
-    123456789,
-    987654321
+    6393694660,
 }
 
 recipients = set()
